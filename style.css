@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:#0f172a;
+    color:white;
+}
+
+.icon-section{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.icon-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap:25px;
+    max-width:900px;
+    margin:auto;
+}
+
+.icon-box{
+    text-decoration:none;
+    color:white;
+    background: rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:20px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 
+        10px 10px 25px rgba(0,0,0,0.5),
+        -10px -10px 25px rgba(255,255,255,0.05);
+
+    transition:0.4s;
+}
+
+.icon{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+}
+
+.icon-box p{
+    margin-top:10px;
+}
+
+.icon-box:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 
+        0 20px 40px rgba(0,0,0,0.7),
+        0 0 20px rgba(0,198,255,0.6);
+}
